@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EthioExpress - Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <a href="index.html" class="logo">EthioExpress</a>
+    <div class="search-container">
+      <input type="text" id="searchBar" placeholder="Search products..." aria-label="Search Products">
+      <div id="searchStatus" aria-live="polite" class="visually-hidden"></div>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <button id="loginBtn">Login</button>
+      <button id="cartBtn">Cart (<span id="cartCount">0</span>)</button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <div class="page-content">
+    <div class="container">
+      <!-- Page Header -->
+      <div class="page-header">
+        <h1>Our Products</h1>
+        <p>Discover our wide range of high-quality electronics and accessories</p>
+      </div>
+
+      <!-- Category Filter -->
+      <section class="container">
+        <div class="category-filter">
+          <button onclick="filterCategory('All')">All</button>
+          <button onclick="filterCategory('Audio')">Audio</button>
+          <button onclick="filterCategory('Wearables')">Wearables</button>
+          <button onclick="filterCategory('Accessories')">Accessories</button>
+          <button onclick="filterCategory('Gaming')">Gaming</button>
+          <button onclick="filterCategory('Smart Home')">Smart Home</button>
+        </div>
+      </section>
+
+      <!-- Products Grid -->
+      <section id="products">
+        <div class="products-grid">
+          <!-- Audio Products -->
+          <div class="product-card" data-category="Audio">
+            <img src="src/images.jfif" alt="Wireless Earbuds"> 
+            <h3>Wireless Earbuds</h3> 
+            <p>$29.99</p>
+            <button onclick="addToCart('Wireless Earbuds', 29.99)">Add to Cart</button>
+          </div>
+          
+          <div class="product-card" data-category="Audio"> 
+            <img src="src/bs.jfif" alt="Bluetooth Speaker">
+            <h3>Bluetooth Speaker</h3> 
+            <p>$24.99</p> 
+            <button onclick="addToCart('Bluetooth Speaker', 24.99)">Add to Cart</button>
+          </div>
+          <div class="product-card" data-category="Wearables"> 
+            <img src="src/noise.jfif" alt="headphones">
+            <h3>headphones</h3> 
+            <p>$24.99</p> 
+            <button onclick="addToCart('headphones', 24.99)">Add to Cart</button>
+          </div>
+          <!-- Wearables -->
+          <div class="product-card" data-category="Wearables">
+            <img src="src/smart.jfif" alt="Smart Watch"> 
+            <h3>Smart Watch</h3>
+            <p>$59.99</p> 
+            <button onclick="addToCart('Smart Watch', 59.99)">Add to Cart</button> 
+          </div>
+
+          <div class="product-card" data-category="Wearables">
+            <img src="src/ft.jfif" alt="Fitness Tracker"> 
+            <h3>Fitness Tracker</h3>
+            <p>$39.99</p> 
+            <button onclick="addToCart('Fitness Tracker', 39.99)">Add to Cart</button> 
+          </div>
+
+          <!-- Accessories -->
+          <div class="product-card" data-category="Accessories"> 
+            <img src="src/ls.jfif" alt="Laptop Stand"> 
+            <h3>Laptop Stand</h3> 
+            <p>$39.99</p>
+            <button onclick="addToCart('Laptop Stand', 39.99)">Add to Cart</button>
+          </div>
+
+          <div class="product-card" data-category="Accessories">
+            <img src="src/phone case.jfif" alt="Phone Case"> 
+            <h3>Phone Case</h3> 
+            <p>$19.99</p>
+            <button onclick="addToCart('Phone Case', 19.99)">Add to Cart</button>
+          </div>
+
+          <div class="product-card" data-category="Accessories">
+            <img src="src/type c.jfif" alt="USB-C Cable"> 
+            <h3>USB-C Cable</h3> 
+            <p>$12.99</p>
+            <button onclick="addToCart('USB-C Cable', 12.99)">Add to Cart</button>
+          </div>
+
+          <!-- Gaming -->
+          <div class="product-card" data-category="Gaming">
+            <img src="src/mose.jfif" alt="Gaming Mouse"> 
+            <h3>Gaming Mouse</h3> 
+            <p>$49.99</p>
+            <button onclick="addToCart('Gaming Mouse', 49.99)">Add to Cart</button>
+          </div>
+
+          <div class="product-card" data-category="Gaming">
+            <img src="src/key.jfif" alt="Gaming Keyboard"> 
+            <h3>Gaming Keyboard</h3> 
+            <p>$79.99</p>
+            <button onclick="addToCart('Gaming Keyboard', 79.99)">Add to Cart</button>
+          </div>
+
+          <!-- Smart Home -->
+          <div class="product-card" data-category="Smart Home">
+            <img src="src/bulb.jfif" alt="Smart Bulb"> 
+            <h3>Smart Bulb</h3> 
+            <p>$24.99</p>
+            <button onclick="addToCart('Smart Bulb', 24.99)">Add to Cart</button>
+          </div>
+
+          <div class="product-card" data-category="Smart Home">
+            <img src="src/smart plug.jfif" alt="Smart Plug"> 
+            <h3>Smart Plug</h3> 
+            <p>$19.99</p>
+            <button onclick="addToCart('Smart Plug', 19.99)">Add to Cart</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 EthioExpress. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#">Facebook</a>
+        <a href="#">Twitter</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Login Modal -->
+  <div class="modal" id="loginModal" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <span class="close" id="closeLogin">&times;</span>
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="eprss.js"></script>
+ 
+</body>
+</html>

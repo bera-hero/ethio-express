@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EthioExpress - About Us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <a href="index.html" class="logo">EthioExpress</a>
+    <div class="search-container">
+      <input type="text" id="searchBar" placeholder="Search products..." aria-label="Search Products">
+      <div id="searchStatus" aria-live="polite" class="visually-hidden"></div>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <button id="loginBtn">Login</button>
+      <button id="cartBtn">Cart (<span id="cartCount">0</span>)</button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <div class="page-content">
+    <div class="container">
+      <!-- Page Header -->
+      <div class="page-header">
+        <h1>About EthioExpress</h1>
+        <p>Your trusted partner in technology and innovation</p>
+      </div>
+
+      <!-- About Content -->
+      <div class="content-section">
+        <h2>Our Story</h2>
+        <p>Founded in 2020, EthioExpress has been at the forefront of bringing cutting-edge technology to Ethiopia. We started with a simple mission: to make quality electronics accessible to everyone while providing exceptional customer service.</p>
+        <p>What began as a small online store has grown into one of Ethiopia's leading electronics retailers, serving thousands of satisfied customers across the country.</p>
+      </div>
+
+      <div class="content-section">
+        <h2>Our Mission</h2>
+        <p>To bridge the digital divide in Ethiopia by providing access to high-quality, affordable technology products while maintaining the highest standards of customer service and satisfaction.</p>
+      </div>
+
+      <div class="content-section">
+        <h2>Our Values</h2>
+        <ul style="list-style-type: none; padding: 0;">
+          <li style="margin-bottom: 1rem; padding-left: 2rem; position: relative;">
+            <strong style="color: #667eea;">Quality:</strong> We only sell products that meet our high standards for durability and performance.
+          </li>
+          <li style="margin-bottom: 1rem; padding-left: 2rem; position: relative;">
+            <strong style="color: #667eea;">Accessibility:</strong> Making technology affordable and accessible to all Ethiopians.
+          </li>
+          <li style="margin-bottom: 1rem; padding-left: 2rem; position: relative;">
+            <strong style="color: #667eea;">Innovation:</strong> Staying ahead of the curve with the latest technology trends.
+          </li>
+          <li style="margin-bottom: 1rem; padding-left: 2rem; position: relative;">
+            <strong style="color: #667eea;">Customer First:</strong> Your satisfaction is our top priority.
+          </li>
+        </ul>
+      </div>
+
+      <div class="content-section">
+        <h2>What We Offer</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem;">
+          <div style="text-align: center; padding: 1.5rem; background: #f8f9fa; border-radius: 10px;">
+            <h3 style="color: #667eea; margin-bottom: 1rem;">Audio & Music</h3>
+            <p>Premium headphones, speakers, and audio accessories for music lovers and professionals.</p>
+          </div>
+          <div style="text-align: center; padding: 1.5rem; background: #f8f9fa; border-radius: 10px;">
+            <h3 style="color: #667eea; margin-bottom: 1rem;">Wearables</h3>
+            <p>Smart watches, fitness trackers, and health monitoring devices to keep you connected.</p>
+          </div>
+          <div style="text-align: center; padding: 1.5rem; background: #f8f9fa; border-radius: 10px;">
+            <h3 style="color: #667eea; margin-bottom: 1rem;">Accessories</h3>
+            <p>Essential accessories including cases, cables, stands, and more for your devices.</p>
+          </div>
+          <div style="text-align: center; padding: 1.5rem; background: #f8f9fa; border-radius: 10px;">
+            <h3 style="color: #667eea; margin-bottom: 1rem;">Gaming</h3>
+            <p>High-performance gaming equipment including mice, keyboards, and accessories.</p>
+          </div>
+          <div style="text-align: center; padding: 1.5rem; background: #f8f9fa; border-radius: 10px;">
+            <h3 style="color: #667eea; margin-bottom: 1rem;">Smart Home</h3>
+            <p>Smart bulbs, plugs, and home automation devices to make your home smarter.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-section">
+        <h2>Why Choose EthioExpress?</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+          <div>
+            <h3 style="color: #667eea;">Fast Delivery</h3>
+            <p>Quick and reliable delivery across Ethiopia with real-time tracking.</p>
+          </div>
+          <div>
+            <h3 style="color: #667eea;">Secure Payment</h3>
+            <p>Multiple payment options including TeleBirr, CBE Birr, and international cards.</p>
+          </div>
+          <div>
+            <h3 style="color: #667eea;">Warranty Support</h3>
+            <p>Comprehensive warranty coverage and excellent customer support.</p>
+          </div>
+          <div>
+            <h3 style="color: #667eea;">Competitive Prices</h3>
+            <p>Best prices in the market with regular discounts and offers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 EthioExpress. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#">Facebook</a>
+        <a href="#">Twitter</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Login Modal -->
+  <div class="modal" id="loginModal" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <span class="close" id="closeLogin">&times;</span>
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="shared.js"></script>
+  <script src="backend-integration.js"></script>
+</body>
+</html>
